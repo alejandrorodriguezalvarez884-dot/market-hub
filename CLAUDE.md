@@ -20,8 +20,10 @@ No tiene servicio ni web propios: el portal los lee y guarda los comentarios. Es
 más, y sus reglas (opinar sí, aconsejar no; los hechos son de las fuentes) están en su `CLAUDE.md`.
 
 Y `the-market-hub-media/`: el canal de YouTube de Market Hub y, desde el 2026-11-02, los **reels
-de Instagram en español** (`the_market_hub_app`): dos diarios automáticos con la apertura y el
-cierre de Wall Street, y desde el 2026-11-12 tres líneas programadas que eligen su tema sin repetir
+de Instagram en español** (`the_market_hub_app`): un diario automático con el cierre de Wall Street, que cuenta el día entero, y en el hueco de la
+apertura, desde el 2026-12-11, la serie «Nico y la caída» (un personaje que no sabe nada de bolsa,
+con una cartera en papel y una decisión al día que se vota en los comentarios; skill `nico-reel`);
+y desde el 2026-11-12 tres líneas programadas que eligen su tema sin repetir
 (Aprende lunes, miércoles y viernes a las 19:30; Lee el gráfico de martes a jueves a las 13:00; A
 fondo martes y jueves a las 19:30; skill `scheduled-reel`), que el usuario también pide a mano con
 un tema. Todo en `the-market-hub-media/docs/reels.md`. Cada vídeo es una carpeta (brief,
@@ -106,7 +108,8 @@ tarea programada no se toca. También se lanza a mano (`/maintenance`).
   sin enlace, de lunes a viernes), que pidió el 2026-10-21; y los reels diarios de Instagram con la
   apertura y el cierre de Wall Street (skill `daily-reel`, que sustituyen a los carruseles de
   `autopost`), que pidió el 2026-11-02, y los de Aprende, Lee el gráfico y A fondo (skill
-  `scheduled-reel`), que pidió el 2026-11-12 (`the-market-hub-media/docs/reels.md`): tareas programadas
+  `scheduled-reel`), que pidió el 2026-11-12, y la serie «Nico y la caída» en lugar del reel de la
+  apertura (skill `nico-reel`), que pidió el 2026-12-11 (`the-market-hub-media/docs/reels.md`): tareas programadas
   de Claude, no un servicio propio. Otra cosa programada se le pregunta antes.
 - **Los resultados nulos se reportan tal cual.**
 
